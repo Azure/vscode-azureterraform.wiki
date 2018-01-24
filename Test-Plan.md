@@ -65,3 +65,9 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * A graph will be shown in VS Code representing either a configuration or execution plan.
 ## Visualize (cloudshell)
 * popup an message dialog telling user that this feature is only available in integrated terminal.
+
+## Push (local)
+* popup an message dialog telling user that this feature is only available when using cloud shell.
+
+## Push (cloudshell)
+* Push terraform related files onto the cloud.
