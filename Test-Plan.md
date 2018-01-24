@@ -58,10 +58,10 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ### Customize
 
 ## Visualize (local)
+**Prerequisite:**: This feature needs dot installed and in the system path. If not, extension will tell user Dot is not installed.
 * Open a terraform project in vscode workspace.
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: visualize'.
-* Will tell user Dot is not installed if cannot find it in environment path.
 * A graph will be shown in VS Code representing either a configuration or execution plan.
 ## Visualize (cloudshell)
 * popup an message dialog telling user that this feature is only available in integrated terminal.
