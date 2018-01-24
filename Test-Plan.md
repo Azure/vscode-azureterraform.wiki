@@ -25,12 +25,12 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ## Basic Command (cloudshell)
 
 ### Init
-  
+
+### Validate
+
 ### Plan
   
 ### Apply
-  
-### Validate
   
 ### Refresh
   
