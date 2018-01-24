@@ -38,7 +38,7 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
   
 
 ## Execute Test (local)
-
+**Prerequisite:** This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
 ### Lint
   
 ### E2E with SSH
@@ -58,7 +58,7 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ### Customize
 
 ## Visualize (local)
-**Prerequisite:**: This feature needs dot installed and in the system path. If not, extension will tell user Dot is not installed.
+**Prerequisite:** This feature needs **Dot** installed and in the system path. If not, extension will tell user **Dot** is not installed.
 * Open a terraform project in vscode workspace.
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: visualize'.
