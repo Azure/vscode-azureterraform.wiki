@@ -11,12 +11,12 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ## Basic Command (local)
 
 ### Init
+
+### Validate
   
 ### Plan
   
 ### Apply
-  
-### Validate
   
 ### Refresh
   
