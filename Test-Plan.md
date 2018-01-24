@@ -5,21 +5,63 @@
 * Have Azure Account as the extension dependency in extension information page.
 
 # Features
+**Prerequisite:** To test extension features, we need to have a terraform project.  
+_If you don't have one, find it from: https://github.com/terraform-providers/terraform-provider-azurerm/tree/master/examples_
 
-## Basic Command
+## Basic Command (local)
 
 ### Init
+  
 ### Plan
+  
 ### Apply
+  
 ### Validate
+  
 ### Refresh
+  
 ### Destroy
 
-## Execute Test
+## Basic Command (cloudshell)
+
+### Init
+  
+### Plan
+  
+### Apply
+  
+### Validate
+  
+### Refresh
+  
+### Destroy
+  
+
+## Execute Test (local)
 
 ### Lint
+  
 ### E2E with SSH
+  
 ### E2E without SSH
+  
+### Customize
+  
+## Execute Test (cloudshell)
+
+### Lint
+  
+### E2E with SSH
+  
+### E2E without SSH
+  
 ### Customize
 
-## Visualize
+## Visualize (local)
+* Open a terraform project in vscode workspace.
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: visualize'.
+* Will tell user Dot is not installed if cannot find it in environment path.
+* A graph will be shown in VS Code representing either a configuration or execution plan.
+## Visualize (cloudshell)
+* popup an message dialog telling user that this feature is only available in integrated terminal.
