@@ -11,63 +11,64 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 
 ## Basic Command (local)
 **Prerequisite:** Running basic command locally requires users have terraform binary in the system path.
+**NOTE:** On Windows press **F1** to **open Command Palette**.  On Mac, press **&#8984;+SHIFT+P** to **open Command Palette.**
 ### Init
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: init'.
 * Will run `terraform init` in the current workspace folder.
 ### Validate
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: validate'.
 * Will run `terraform validate` in the current workspace folder.
 * If there is syntax errors in the current terraform project, they will be shown as the command result
 ### Plan
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: plan'.
 * Will run `terraform plan` in the current workspace folder.
 * The command will show what actions are necessary to achieve the desired state specified in the configuration files.
 ### Apply
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: apply'.
 * Will run `terraform apply` in the current workspace folder.
 * Will apply the changes required to reach the desired state of the configuration.
 ### Refresh
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: refresh'.
 * Will run `terraform refresh` in the current workspace folder.
 * Will reconcile the state Terraform knows about (via its state file) with the real-world infrastructure.
 ### Destroy
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: destroy'.
 * Will run `terraform destroy` in the current workspace folder.
 * Will destroy the Terraform-managed infrastructure.
 ## Basic Command (cloudshell)
 
 ### Init
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: init'.
 * Will run `terraform init` in the current working directory.
 ### Validate
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: validate'.
 * Will run `terraform validate` in the current working directory.
 * If there is syntax errors in the current terraform project, they will be shown as the command result
 ### Plan
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: plan'.
 * Will run `terraform plan` in the current working directory.
 * The command will show what actions are necessary to achieve the desired state specified in the configuration files.
 ### Apply
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: apply'.
 * Will run `terraform apply` in the current working directory.
 * Will apply the changes required to reach the desired state of the configuration.
 ### Refresh
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: refresh'.
 * Will run `terraform refresh` in the current working directory.
 * Will reconcile the state Terraform knows about (via its state file) with the real-world infrastructure.
 ### Destroy
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: destroy'.
 * Will run `terraform destroy` in the current working directory.
 * Will destroy the Terraform-managed infrastructure.
@@ -77,53 +78,53 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
 * For the E2E test, the extension use Test Kitchen as the integration tool for testing infrastructure code. If you don't hava an project that has setup the integration tests, you can use this one: https://github.com/Azure/terraform-azurerm-network 
 ### Lint
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'lint'.
 * A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
 * Go to the output channel to see the result.
 
 ### E2E without SSH
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
 * A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
 * Go to the output channel to see the result.
 
 ### E2E with SSH
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
 * A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
 * Go to the output channel to see the result.
 * _Difference from **E2E without SSH**: If user selects **E2E without SSH**, the .ssh folder will be mounted to the Docker image as a volumn._
 
 ### Customize
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'custom'.
 * A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run and running the user customized command.
 * Go to the output channel to see the result.
 ## Execute Test (cloudshell)
 **Notes:** All the tests will be run in a real ACI on Azure, you can specify the ACI name and resource group name in VS Code settings, otherwise, extension will use default values. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
 ### Lint
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'lint'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 
 ### E2E without SSH
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * The ACI will run the E2E test.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 
 ### E2E with SSH
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * The ACI will run the E2E test.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 
 ### Customize
-* Click 'F1' to open the Command Palette.
+* Open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'custom'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * The ACI will run the user customized command after starting up.
