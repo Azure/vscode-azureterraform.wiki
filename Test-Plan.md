@@ -10,7 +10,7 @@
 _If you don't have one, find it from: https://github.com/terraform-providers/terraform-provider-azurerm/tree/master/examples_
 
 ## Basic Command (local)
-**Prerequisite:** Running basic command locally requires users have terraform binary in the system path.  If running terraform locally, see [Running Terraform from Azure CLI](https://www.terraform.io/docs/providers/azurerm/authenticating_via_azure_cli.html) for instructions on setup.
+**Prerequisite:** Running basic command locally requires users have terraform binary in the system path.  See [Running Terraform from Azure CLI](https://www.terraform.io/docs/providers/azurerm/authenticating_via_azure_cli.html) for instructions on SPN setup.
 
 **NOTE:** On Windows press `F1` to **open Command Palette**.  On Mac, press &#8984;`+SHIFT+P` to **open Command Palette.**
 ### Init
