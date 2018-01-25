@@ -11,6 +11,7 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 
 ## Basic Command (local)
 **Prerequisite:** Running basic command locally requires users have terraform binary in the system path.
+
 **NOTE:** On Windows press `F1` to **open Command Palette**.  On Mac, press &#8984;`+SHIFT+P` to **open Command Palette.**
 ### Init
 * Open the Command Palette.
