@@ -74,13 +74,19 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ## Execute Test (local)
 **Prerequisite:** This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
 ### Lint
-  
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'lint'.
+* A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
+* Go to the output channel to see the result.
 ### E2E with SSH
   
 ### E2E without SSH
   
 ### Customize
-  
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'custom'.
+* A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run and running the user customized command.
+* Go to the output channel to see the result.
 ## Execute Test (cloudshell)
 **Notes:** All the tests will be run in a real ACI on Azure, you can specify the ACI name and resource group name in VS Code settings, otherwise, extension will use default values. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
 ### Lint
@@ -94,7 +100,7 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
   
 ### Customize
 * Click 'F1' to open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'lint'.
+* Select 'Terraform Azure: execute test', then 'custom'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * The ACI will run the user customized command after starting up.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
