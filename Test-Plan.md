@@ -142,3 +142,6 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 
 ## Push (cloudshell)
 * Push terraform project files onto the cloud. You can specify the file type you want to upload through extension settings. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
+
+## File Watcher
+* If the user adds/deletes/changes any workspace files which match the pattern defined in `tf-azure.files`, the extension will sync files onto the cloud.
