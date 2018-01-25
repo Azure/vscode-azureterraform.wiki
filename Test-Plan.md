@@ -1,4 +1,5 @@
 # Basic
+* Get the extension's newest daily build from: https://vscjavaci.cloudapp.net/job/vscode_terraform/job/vscode_terraform_daily/
 * Can install successfully.
 * Icon, extension name, publisher, version is correct.
 * Can see changelogs in extension information page
@@ -72,16 +73,28 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * Will destroy the Terraform-managed infrastructure.
 
 ## Execute Test (local)
-**Prerequisite:** This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
+**Prerequisite:** 
+* This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
+* For the E2E test, the extension use Test Kitchen as the integration tool for testing infrastructure code. If you don't hava an project that has setup the integration tests, you can use this one: https://github.com/Azure/terraform-azurerm-network 
 ### Lint
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'lint'.
 * A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
 * Go to the output channel to see the result.
-### E2E with SSH
-  
+
 ### E2E without SSH
-  
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
+* A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
+* Go to the output channel to see the result.
+
+### E2E with SSH
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
+* A (Docker image)[https://hub.docker.com/r/microsoft/terraform-test/] will be run.
+* Go to the output channel to see the result.
+* _Difference from **E2E without SSH**: If user selects **E2E without SSH**, the .ssh folder will be mounted to the Docker image as a volumn._
+
 ### Customize
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'custom'.
@@ -94,10 +107,21 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * Select 'Terraform Azure: execute test', then 'lint'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
-### E2E with SSH
-  
+
 ### E2E without SSH
-  
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
+* An ACI will be provisioned through terraform if target resource not exists.
+* The ACI will run the E2E test.
+* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
+
+### E2E with SSH
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
+* An ACI will be provisioned through terraform if target resource not exists.
+* The ACI will run the E2E test.
+* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
+
 ### Customize
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: execute test', then 'custom'.
