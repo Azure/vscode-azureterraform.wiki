@@ -9,7 +9,7 @@
 _If you don't have one, find it from: https://github.com/terraform-providers/terraform-provider-azurerm/tree/master/examples_
 
 ## Basic Command (local)
-
+**Prerequisite:** Running basic command locally requires users have terraform binary in the system path.
 ### Init
 * Click 'F1' to open the Command Palette.
 * Select 'Terraform Azure: init'.
@@ -82,15 +82,22 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 ### Customize
   
 ## Execute Test (cloudshell)
-
+**Notes:** All the tests will be run in a real ACI on Azure, you can specify the ACI name and resource group name in VS Code settings, otherwise, extension will use default values. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
 ### Lint
-  
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'lint'.
+* An ACI will be provisioned through terraform if target resource not exists.
+* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 ### E2E with SSH
   
 ### E2E without SSH
   
 ### Customize
-
+* Click 'F1' to open the Command Palette.
+* Select 'Terraform Azure: execute test', then 'lint'.
+* An ACI will be provisioned through terraform if target resource not exists.
+* The ACI will run the user customized command after starting up.
+* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 ## Visualize (local)
 **Prerequisite:** This feature needs **Dot** installed and in the system path. If not, extension will tell user **Dot** is not installed.
 * Open a terraform project in vscode workspace.
@@ -104,4 +111,4 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * Popup an message dialog telling user that this feature is only available when using cloud shell.
 
 ## Push (cloudshell)
-* Push terraform related files onto the cloud.
+* Push terraform project files onto the cloud. You can specify the file type you want to upload through extension settings. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
