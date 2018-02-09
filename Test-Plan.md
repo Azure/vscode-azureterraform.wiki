@@ -96,18 +96,11 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run.
 * Go to the output channel to see the result.
 
-### E2E without SSH
+### End to End
 * Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
+* Select 'Terraform Azure: execute test', then 'end to end'.
 * A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run.
 * Go to the output channel to see the result.
-
-### E2E with SSH
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
-* A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run.
-* Go to the output channel to see the result.
-* _Difference from **E2E without SSH**: If user selects **E2E without SSH**, the .ssh folder will be mounted to the Docker image as a volumn._
 
 ### Customize
 * Open the Command Palette.
@@ -124,16 +117,9 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * An ACI will be provisioned through terraform if target resource not exists.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
 
-### E2E without SSH
+### End to End
 * Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'e2e - no ssh'.
-* An ACI will be provisioned through terraform if target resource not exists.
-* The ACI will run the E2E test.
-* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
-
-### E2E with SSH
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'e2e - with ssh'.
+* Select 'Terraform Azure: execute test', then 'end to end'.
 * An ACI will be provisioned through terraform if target resource not exists.
 * The ACI will run the E2E test.
 * Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
