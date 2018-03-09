@@ -85,52 +85,6 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * Will run `terraform destroy` in the current working directory.
 * Will destroy the Terraform-managed infrastructure.
 
-## Execute Test (local)
-**Prerequisite:** 
-* This feature needs **Docker** installed and in the system path. If not, extension will tell user **Docker** is not installed.
-* For the E2E test, the extension use Test Kitchen as the integration tool for testing infrastructure code. If you don't hava an project that has setup the integration tests, you can use this one: https://github.com/Azure/terraform-azurerm-network 
-
-### Lint
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'lint'.
-* A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run.
-* Go to the output channel to see the result.
-
-### End to End
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'end to end'.
-* A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run.
-* Go to the output channel to see the result.
-
-### Customize
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'custom'.
-* A [Docker image](https://hub.docker.com/r/microsoft/terraform-test/) will be run and running the user customized command.
-* Go to the output channel to see the result.
-
-## Execute Test (cloudshell)
-**Notes:** All the tests will be run in a real ACI on Azure, you can specify the ACI name and resource group name in VS Code settings, otherwise, extension will use default values. See [README.MD](https://github.com/Azure/vscode-terraform-azure#extension-settings) for details.
-
-### Lint
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'lint'.
-* An ACI will be provisioned through terraform if target resource not exists.
-* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
-
-### End to End
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'end to end'.
-* An ACI will be provisioned through terraform if target resource not exists.
-* The ACI will run the E2E test.
-* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
-
-### Customize
-* Open the Command Palette.
-* Select 'Terraform Azure: execute test', then 'custom'.
-* An ACI will be provisioned through terraform if target resource not exists.
-* The ACI will run the user customized command after starting up.
-* Entering 'az container logs -g TerraformTestRG -n terraformtesting' in the cloud shell terminal to view logs.
-
 ## Visualize (local)
 **Prerequisite:** This feature needs **Dot** installed and in the system path. If not, extension will tell user **Dot** is not installed.
 * Open a terraform project in vscode workspace.
