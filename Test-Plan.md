@@ -86,8 +86,9 @@ _If you don't have one, find it from: https://github.com/terraform-providers/ter
 * Will destroy the Terraform-managed infrastructure.
 
 ## Execute Test (local)
-**Prerequisite:** This feature needs Docker installed and in the system path. If not, extension will tell user Docker is not installed.
-For the E2E test, the extension use Test Kitchen as the integration tool for testing infrastructure code. If you don't hava an project that has setup the integration tests, you can use this one: https://github.com/Azure/terraform-azurerm-network
+**Prerequisite:**
+* This feature needs Docker installed and in the system path. If not, extension will tell user Docker is not installed.
+* For the E2E test, the extension use Test Kitchen as the integration tool for testing infrastructure code. If you don't hava an project that has setup the integration tests, you can use this one: https://github.com/Azure/terraform-azurerm-network
 
 ### Lint
 * Open the Command Palette.
